@@ -124,3 +124,11 @@ Both services are consumed transparently through injection — there are no CLI 
 **Temporary files** — `MimetypeManager` writes content to a temp file for each unique `File` instance (first access only). The temp file is cleaned up automatically by `TemporaryFiles` on PHP shutdown.
 
 **Memoisation scope** — results are cached in a `WeakMap` for the lifetime of the `MimetypeManager` / `ContentHashManager` service instance (i.e., one request). The `File` object must remain in scope for the cache entry to be retained; when the `File` is garbage-collected, the cached result is released automatically.
+
+## License
+
+Copyright (c) Patrick Morpey
+
+This package is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/); see the `LICENSE` file.
+In short: you may use it in any project, commercial or otherwise. If you distribute modified versions of these files,
+those files must stay under the MPL 2.0 with their copyright notices intact.
